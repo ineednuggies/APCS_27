@@ -31,14 +31,25 @@ class starter {
 	}
 
 	public static void printArray(String[] arr){
-
+		for(int n = 0; n < arr.length; n++){
+			if (n == arr.length-1){
+				System.out.println(arr[n]);
+			} else {
+			System.out.print(arr[n] +", ");
+			}
+		}
 	}
-
 	public static void leftShift(String [] arr){
-
+		String temp = arr[0];
+		 for(int n = 0; n<arr.length-1; n++){
+			arr[n] = arr[n+1];
+		 }
+		 arr[arr.length-1] = temp;
 	}
 
 	public static void leftShift(String [] arr, int num){
-
+		for(int i = 0; i < num; i++){
+			leftShift(arr);
+		}
 	}
 }
