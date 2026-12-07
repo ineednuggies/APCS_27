@@ -31,7 +31,17 @@ class starter {
 			String choice = sc.nextLine();
 			System.out.println();
 
-			// Your code goes here.
+			if(choice.equals("1")){
+				System.out.println(choice);
+			} else if(choice.equals("2")){
+				printsArray(arr);
+			} else if(choice.equals("3")){
+				printsArrayBack(arr);
+			} else if(choice.equals("4")){
+				System.out.println("How many words of the text would you like to print?")
+				int num = sc.nextInt();
+				printsNumber(arr, num);
+			}
 
 			System.out.println("----------");
 		}
@@ -42,7 +52,9 @@ class starter {
 		The printsArray method prints the entire array given.
 	*/
 	public static void printsArray(String[] arr){
-
+		for(String n: arr){
+			System.out.print(n);
+		}
 	}
 
 
@@ -50,7 +62,9 @@ class starter {
 		The printsArrayBack method prints the entire array given in opposite order.
 	*/
 	public static void printsArrayBack(String[] arr){
-
+		for(int i = arr.length - 1; i >= 0; i--){
+			System.out.print(arr[i]);
+		}
 	}
 
 
@@ -60,7 +74,19 @@ class starter {
 			This should immediately end the method.
 	*/
 	public static void printsNumber(String[] arr, int num){
-
+		int times = num;
+		while((times>0) && (times < arr.length - 1)){
+		for(int i = 0; i < arr.length; i++){
+			times--;
+			System.out.print(arr[i]);
+		}
+		}
+		if(times > (arr.length-1)){
+			System.out.println("number too high, try again.");
+		} else if(times < 0){
+			System.out.println("number too low, try again.");
+		}
+		
 	}
 
 
@@ -70,8 +96,13 @@ class starter {
 		The count is returned to the call.
 	*/
 	public static int checksArray(String[] arr, String check){
-
-		return 0;	// Dummy value, delete when needed.
+		int count = 0;
+		for(String n:arr){
+			if (n.equals(check)){
+				count++;
+			}
+		}
+		return count;	// Dummy value, delete when needed.
 	}
 
 
@@ -83,7 +114,7 @@ class starter {
 	*/
 	public static String mostCommon(String[] arr){
 
-		return "";	// Dummy value, delete when needed.
+		
 	}
 
 
