@@ -9,7 +9,9 @@ class starter {
         //Creating Scanner instance to read File in Java
         Scanner numLines = new Scanner(text);			// Scanner for counting number of lines
         Scanner sc = new Scanner(text);					// New Scanner for taking in the lines.
-     
+
+
+
 	 	// Count number of lines in text file.
 		int count = 0; 
         while(numLines.hasNextLine()){		//Checks if there's a nextLine, breaks if none found.
@@ -29,7 +31,18 @@ class starter {
 
 		/* ----------------------------------------------------------------------------------------- */
 		// Start here, use the array passwords
+        String [] symbols = "!@#$%^&*";
 
+        for(String n: passwords){
+            int Strength = 0;
+            if(n.length() >= 8){
+                Strength = 1;
+            }
+            
+            for(String i:n){
+                if()
+            }
+        }
 		
 	}
 }
